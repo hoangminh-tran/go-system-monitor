@@ -1,0 +1,5 @@
+# Ignore log files
+*.log
+
+# Ignore CSV output files
+*.csv
